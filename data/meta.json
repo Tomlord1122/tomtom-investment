@@ -1,62 +1,62 @@
 {
-  "updated_at": "2026-11-30T02:54:43Z",
+  "updated_at": "2026-12-01T10:08:50Z",
   "source": "Yahoo Finance chart API, monthly adjusted close",
   "symbols": [
     {
       "symbol": "0050.TW",
       "ok": true,
-      "months": 216,
+      "months": 217,
       "start": "2008-12",
-      "end": "2026-11"
+      "end": "2026-12"
     },
     {
       "symbol": "00646.TW",
       "ok": true,
-      "months": 132,
+      "months": 133,
       "start": "2015-12",
-      "end": "2026-11"
+      "end": "2026-12"
     },
     {
       "symbol": "00679B.TWO",
       "ok": true,
-      "months": 119,
+      "months": 120,
       "start": "2017-01",
-      "end": "2026-11"
+      "end": "2026-12"
     },
     {
       "symbol": "00719B.TWO",
       "ok": true,
-      "months": 107,
+      "months": 108,
       "start": "2018-01",
-      "end": "2026-11"
+      "end": "2026-12"
     },
     {
       "symbol": "00720B.TWO",
       "ok": true,
-      "months": 107,
+      "months": 108,
       "start": "2018-01",
-      "end": "2026-11"
+      "end": "2026-12"
     },
     {
       "symbol": "00865B.TW",
       "ok": true,
-      "months": 85,
+      "months": 86,
       "start": "2019-11",
-      "end": "2026-11"
+      "end": "2026-12"
     },
     {
       "symbol": "2330.TW",
       "ok": true,
-      "months": 323,
+      "months": 324,
       "start": "2000-01",
-      "end": "2026-11"
+      "end": "2026-12"
     },
     {
       "symbol": "2454.TW",
       "ok": true,
-      "months": 305,
+      "months": 306,
       "start": "2001-07",
-      "end": "2026-11"
+      "end": "2026-12"
     },
     {
       "symbol": "VTI",
